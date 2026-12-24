@@ -4,8 +4,9 @@ import {sum} from './helper'
 import Button from '@mui/material/Button';
 import DeleteIcon from '@mui/icons-material/Delete';
 import Alert from '@mui/material/Alert';
-import MinorProject from './minor-project/MinorProject';
+// import MinorProject from './minor-project/MinorProject';
 import "./App.css"
+import WeatherApp from './minor-project/WeatherApp';
 
 
 const App = () => {
@@ -36,7 +37,7 @@ const App = () => {
 
   return(
     <div className="App">
-      <MinorProject/>
+      <WeatherApp />
     </div>
   )
 
